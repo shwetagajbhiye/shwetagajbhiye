@@ -20,10 +20,8 @@ I use GitHub to build, experiment, document, share knowledge and engage with the
 
 | Repository | Focus |
 |---|---|
-| [Enterprise Transformation Framework](https://github.com/shwetagajbhiye/enterprise-transformation-framework) | Strategy, decision frameworks, business value and governance. |
-| [Enterprise Transformation Workbench](https://github.com/shwetagajbhiye/enterprise-transformation-workbench) | Engineering experiments, code, architectures and practical implementations. |
+| [AI Transformation Playbook](https://github.com/shwetagajbhiye/ai-transformation-playbook) | Practical guides and tools for finding value, building the business case, and deciding when to pilot or scale AI. |
 | [RPA to Agentic AI](https://github.com/shwetagajbhiye/rpa-to-agentic-ai) | Technical learning, engineering practices and workforce transition. |
-| [Executive Portfolio](https://github.com/shwetagajbhiye/executive-portfolio) | Leadership, transformation and execution portfolio. |
 
 ### My transformation philosophy
 
